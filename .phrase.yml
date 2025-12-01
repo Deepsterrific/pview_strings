@@ -8,7 +8,9 @@ phrase:
       project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
       params:
         file_format: react_simple_json
+        update_descriptions: true
         update_translations: true
+        autotranslate: true
         tags: Copilot
 
     # OKR
@@ -16,7 +18,9 @@ phrase:
       project_id: 1f7127b871a3e4f5872c37836ca06116
       params:
         file_format: simple_json
+        update_descriptions: true
         update_translations: true
+        autotranslate: true
         tags: OKR
 
 
