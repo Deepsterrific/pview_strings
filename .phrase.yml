@@ -11,7 +11,6 @@ phrase:
         locale_id: en-US
         update_descriptions: true
         update_translations: true
-        autotranslate: true
         tags: Copilot
 
     # OKR
@@ -22,7 +21,6 @@ phrase:
         locale_id: en-US
         update_descriptions: true
         update_translations: true
-        autotranslate: true
         tags: OKR
 
 
