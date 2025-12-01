@@ -1,0 +1,21 @@
+{
+  "app.about": "Acerca de",
+  "app.about.description": "¡Más información sobre nosotros!",
+  "app.about.paragraph": "Que hacemos",
+  "app.about.subtitle": "Aprenda más acerca de nosotros",
+  "app.about.title": "Quiénes somos",
+  "app.description": "Una aplicación muy sencilla con fines de demostración.",
+  "app.footer.cta": "Visítanos en",
+  "app.landing_page": "Página de destino",
+  "app.landing_page.description": "Bienvenido a esta aplicación de demostración. Quédate un rato y traduce.",
+  "app.landing_page.subtitle": "Esta es una demostración para i18n.",
+  "app.landing_page.title": "Mi aplicación de demostración",
+  "app.langs.english": "Inglés",
+  "app.services": "Servicios",
+  "app.services.description": "Echa un vistazo a estos servicios",
+  "app.services.title": "Servicios aquí",
+  "app.subtitle": "Aplicación de demostración i18n",
+  "app.support": "Comuníquese con nuestro equipo de soporte para cualquier problema técnico.",
+  "app.supporthours": "Estamos disponibles las 24 horas del día, los 7 días de la semana.",
+  "app.title": "Aplicación de demostración"
+}
