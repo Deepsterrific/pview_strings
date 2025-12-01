@@ -4,20 +4,22 @@ phrase:
   push:
     sources:
     # Copilot
-    - file: ./Copilot/translations/<locale_name>.json
+    - file: ./Copilot/translations/en-US.json
       project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
       params:
         file_format: react_simple_json
+        locale_id: en-US
         update_descriptions: true
         update_translations: true
         autotranslate: true
         tags: Copilot
 
     # OKR
-    - file: ./OKR/translations/<locale_name>.json
+    - file: ./OKR/translations/en-US.json
       project_id: 1f7127b871a3e4f5872c37836ca06116
       params:
         file_format: react_simple_json
+        locale_id: en-US
         update_descriptions: true
         update_translations: true
         autotranslate: true
@@ -27,15 +29,49 @@ phrase:
   pull:
     targets:
      # Copilot
-    - file: ./Copilot/translations/<locale_name>.json
+    - file: ./Copilot/translations/de-DE.json
       project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
       params:
         file_format: react_simple_json
+        locale_id: de-DE
+        tags: Copilot
+
+     # Copilot
+    - file: ./Copilot/translations/fr-FR.json
+      project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
+      params:
+        file_format: react_simple_json
+        locale_id: fr-FR
+        tags: Copilot
+
+    # Copilot
+    - file: ./Copilot/translations/es-ES.json
+      project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
+      params:
+        file_format: react_simple_json
+        locale_id: es-ES
         tags: Copilot
 
     # OKR
-    - file: ./OKR/translations/<locale_name>.json
+    - file: ./OKR/translations/de-DE.json
       project_id: 1f7127b871a3e4f5872c37836ca06116
       params:
         file_format: react_simple_json
+        locale_id: de-DE
+        tags: OKR
+
+    # OKR
+    - file: ./OKR/translations/es-ES.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: react_simple_json
+        locale_id: es-ES
+        tags: OKR
+
+    # OKR
+    - file: ./OKR/translations/fr-FR.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: react_simple_json
+        locale_id: fr-FR
         tags: OKR
