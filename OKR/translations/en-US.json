@@ -1,0 +1,21 @@
+{
+  "app.about": "About",
+  "app.about.description": "More information about us!",
+  "app.about.paragraph": "What we do",
+  "app.about.subtitle": "Learn more about us",
+  "app.about.title": "About Us",
+  "app.description": "A very simple app for demonstration purposes.",
+  "app.footer.cta": "Check us out on",
+  "app.landing_page": "Landing Page",
+  "app.landing_page.description": "Welcome to this demo app. Stay a while and translate.",
+  "app.landing_page.subtitle": "This is a demo for i18n.",
+  "app.landing_page.title": "My Demo App",
+  "app.langs.english": "English",
+  "app.services": "Services",
+  "app.services.description": "Check out these services",
+  "app.services.title": "Services here",
+  "app.subtitle": "i18n Demo App",
+  "app.title": "Demo App",
+  "app.support": "Please contact our support team for any technical issues",
+  "app.supporthours": "We are available 24 hours a day, 7 days a week."
+}

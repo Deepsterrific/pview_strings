@@ -1,0 +1,39 @@
+phrase:
+  access_token: 4442b135e299853cc8d150963c867e9c2c7db0af57b0b73365fbe09237f74515
+
+  push:
+    sources:
+    # Copilot
+    - file: ./projects/Copilot/translations/<locale_name>.json
+      project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
+      params:
+        file_format: react_simple_json
+        update_translations: true
+        tags: Copilot
+
+  push:
+    sources:
+    # OKR
+    - file: ./projects/OKR/translations/<locale_name>.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: simple_json
+        update_translations: true
+        tags: OKR
+
+
+  pull:
+    targets:
+     # Copilot
+    - file: ./projects/Copilot/translations/<locale_name>.json
+      project_id: 2cc11adfb7b95d4cebee44636b3dd6e8
+      params:
+        file_format: react_simple_json
+        tags: Copilot
+
+    # OKR
+    - file: ./projects/OKR/translations/<locale_name>.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: simple_json
+        tags: OKR

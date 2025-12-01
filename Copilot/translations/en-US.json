@@ -1,0 +1,1114 @@
+{
+  "+5wTRF": {
+    "defaultMessage": "About me",
+    "description": "Title of the the modal for users to enter personalization data to be passed into Anvi"
+  },
+  "+D8awF": {
+    "defaultMessage": "Favorites are any prompts saved from Anvi. Edit prompts by typing within the grid. Remove any unwanted prompts and have up to 50 within your library.",
+    "description": "Manage favorite prompts modal description"
+  },
+  "+GADSU": {
+    "defaultMessage": "Cannot save an agent with an empty prompt.",
+    "description": "Message to display to the user when attempting to save an agent with an empty prompt"
+  },
+  "+GSakN": {
+    "defaultMessage": "No",
+    "description": "Label for the button to cancel cancelling pending uploads"
+  },
+  "+Ku4QC": {
+    "defaultMessage": "Engineering Manager",
+    "description": "Label for the Engineering Manager role option for user to select in the personalization modal"
+  },
+  "+N9/XF": {
+    "defaultMessage": "The prompt name is optional. If left unspecified, the prompt will be used instead.",
+    "description": "Tooltip for name input in create favorite modal"
+  },
+  "+e4mEv": {
+    "defaultMessage": "Thanks for the feedback",
+    "description": "Thank the user for sharing feedback details"
+  },
+  "+snCY6": {
+    "defaultMessage": "Agents must have a name",
+    "description": "Message to display to the user when attempting to save an agents without a name"
+  },
+  "/1rxSD": {
+    "defaultMessage": "Related errors",
+    "description": "Label for an option for the WorkflowScheduleForm_Reporting_ReportContent_Combobox"
+  },
+  "/32Ztr": {
+    "defaultMessage": "Agents cannot have more than 5 prompts.",
+    "description": "Message to display to the user when attempting to save an agent more than 5 prompts"
+  },
+  "/LPO4n": {
+    "defaultMessage": "detailed",
+    "description": "Label for the detailed communication style option in the personalization modal"
+  },
+  "/MXhOQ": {
+    "defaultMessage": "You currently have no documents. Contact admin for upload requests to Knowledge Library.",
+    "description": "When document modal that shows users customer documents is empty"
+  },
+  "/gTG5m": {
+    "defaultMessage": "Remind me later",
+    "description": "Action option button found in the initial personalization message that shows users suggested prompts instead of the initial personalization message"
+  },
+  "/iM7q8": {
+    "defaultMessage": "ROLE & EXPERIENCE",
+    "description": "Header label for the role and experience section of the personalization modal"
+  },
+  "/zZ/cd": {
+    "defaultMessage": "Agent names cannot exceed 100 characters",
+    "description": "Message to display to the user when attempting to save agents with names over 100 characters"
+  },
+  "17CjKc": {
+    "defaultMessage": "The limit of {maxQuestions} saved questions has been reached. Remove {numToRemove} before adding more.",
+    "description": "Label of the error notification when there are too many prompts in favorites to copy to favorite prompts"
+  },
+  "1HYk6a": {
+    "defaultMessage": "Time",
+    "description": "Label for header of the column containing the run time in the agent schedule history grid "
+  },
+  "1ROVbF": {
+    "defaultMessage": "LANGUAGE & STYLE",
+    "description": "Header label for the language and style section of the personalization modal"
+  },
+  "1fyAIh": {
+    "defaultMessage": "Add favorite",
+    "description": "Button label for adding a new favorite question"
+  },
+  "1msFn5": {
+    "defaultMessage": "Add to existing favorite",
+    "description": "The label of the submenu header for adding to existing favorites"
+  },
+  "1owvSz": {
+    "defaultMessage": "conversational",
+    "description": "Label for the conversational communication style option in the personalization modal"
+  },
+  "1qFpGs": {
+    "defaultMessage": "your name",
+    "description": "Placeholder text for the natural language name input in the personalization modal"
+  },
+  "22tR1a": {
+    "defaultMessage": "Remove agent",
+    "description": "Button label for deleting an agent"
+  },
+  "2BZ8Im": {
+    "defaultMessage": "{acronym} stands for {phrase}.",
+    "description": "Prompt template for user to enter their proprietary terminology and acronyms and associated definitions into the personalization modal"
+  },
+  "2D/J+l": {
+    "defaultMessage": "Uploaded",
+    "description": "Label for uploaded document"
+  },
+  "2KMRlg": {
+    "defaultMessage": "Anvi is a generative AI assistant designed to access, connect, and provide visibility into your organization’s unique data intelligence. Easily converse with Anvi to ask questions about your enterprise data using natural language. Gain insight, receive recommendations, and take action. Think of Anvi like your personal data analytics expert ensuring you make confident, informed, and fast strategic decisions.",
+    "description": "About Anvi description"
+  },
+  "2Uv2sH": {
+    "defaultMessage": "Analyzed Question",
+    "description": "Past signposting step where user question was analyzed"
+  },
+  "2z2IM3": {
+    "defaultMessage": "You don't have any favorite prompts yet. Select the star to the left of any prompt to have it show up in this list.",
+    "description": "Info message for favorite question drop down when the user has no favorite questions"
+  },
+  "3WQOwW": {
+    "defaultMessage": "Please confirm the action",
+    "description": "Message displayed within a message with action options asking for user input"
+  },
+  "3YU5bH": {
+    "defaultMessage": "You have pending uploads. Are you sure you want to cancel?",
+    "description": "User facing warning when closing the knowledge library modal with an upload in progress"
+  },
+  "3oKkaQ": {
+    "defaultMessage": "TERMINOLOGY & ACRONYMS",
+    "description": "Header label for the terminology and acronyms section of the personalization modal"
+  },
+  "3rob8G": {
+    "defaultMessage": "Send",
+    "description": "Send detailed feedback to Anvi"
+  },
+  "421I72": {
+    "defaultMessage": "Profile",
+    "description": "Header label for the profile section of the personalization modal"
+  },
+  "43/Y2S": {
+    "defaultMessage": "Cannot save an agent with no prompts.",
+    "description": "Message to display to the user when attempting to save an agent with no prompts"
+  },
+  "43Xi8u": {
+    "defaultMessage": "{agentName} response:",
+    "description": "Past signposting step for analyzing the agent response"
+  },
+  "495z+N": {
+    "defaultMessage": "Required",
+    "description": "Validation message when question not provided"
+  },
+  "4LUFDl": {
+    "defaultMessage": "Favorite agents",
+    "description": "Header of the favorite agents section in the agent combobox in the create favorite modal"
+  },
+  "54xYho": {
+    "defaultMessage": "Completed",
+    "description": "The value indicating a completed run in the column containing the run result in the agent schedule history grid "
+  },
+  "5KY2NA": {
+    "defaultMessage": "Create favorite",
+    "description": "The header of the create favorite modal"
+  },
+  "5imD/q": {
+    "defaultMessage": "Favorite Prompts",
+    "description": "Header of the favorite prompts section in the prompts menu"
+  },
+  "5vb7GE": {
+    "defaultMessage": "Director",
+    "description": "Label for the Director role option for user to select in the personalization modal"
+  },
+  "654vJz": {
+    "defaultMessage": "Schedule",
+    "description": "Label for section containing the agent schedule time and frequency"
+  },
+  "6DRKbE": {
+    "defaultMessage": "Thoughtful Mode may take longer to respond, as it conducts a deeper analysis of insights and sources",
+    "description": "Tooltip for peformance strategy switch"
+  },
+  "6iqANk": {
+    "defaultMessage": "Save",
+    "description": "Save button for modal windows"
+  },
+  "6kQXvW": {
+    "defaultMessage": "Location",
+    "description": "Menu title for Anvi screen location settings"
+  },
+  "6sEwYq": {
+    "defaultMessage": "Good evening",
+    "description": "Greeting when evening time"
+  },
+  "7jXIgv": {
+    "defaultMessage": "privacy statement",
+    "description": "Description of the link"
+  },
+  "7k+TKp": {
+    "defaultMessage": "Prompts",
+    "description": "The label of the prompts tab on the manage favorites modal"
+  },
+  "7tIfcP": {
+    "defaultMessage": "Library",
+    "description": "The label of the Library tab on the manage favorites modal"
+  },
+  "81dEvm": {
+    "defaultMessage": "No agents yet. Start creating a favorite agent.",
+    "description": "Label shown to users when agent list is empty in the manage favorites modal"
+  },
+  "8C6/yD": {
+    "defaultMessage": "Prompt",
+    "description": "Label for the prompt column in the agent grid. The prompt column contains the question that will be asked at this step of thw agent."
+  },
+  "9+rpfO": {
+    "defaultMessage": "Shorter",
+    "description": "Retry option label for retrying LLM response to be shorter"
+  },
+  "9AMVIp": {
+    "defaultMessage": "Automate Steps",
+    "description": "Label for the checkbox that toggles whether or not actions performed by this agent requires user confirmation"
+  },
+  "9QQapQ": {
+    "defaultMessage": "Cancel Uploads",
+    "description": "Modal header when user chooses to cancel uploads in progress"
+  },
+  "9mKrUB": {
+    "defaultMessage": "No files to upload",
+    "description": "Header text if no files to upload"
+  },
+  "9t/bkG": {
+    "defaultMessage": "Select content to include in report",
+    "description": "Placeholder for the combobox that specifies the content of the report"
+  },
+  "A+mZfb": {
+    "defaultMessage": "Saves me time/effort",
+    "description": "Positive feedback modal, precanned checkbox option 3"
+  },
+  "A1DL9d": {
+    "defaultMessage": "Steps",
+    "description": "Label for section containing the name input and the grid of steps"
+  },
+  "AMUm4B": {
+    "defaultMessage": "Name",
+    "description": "Label for name input for an agent"
+  },
+  "ATbZeX": {
+    "defaultMessage": "Close",
+    "description": "Button for closing Anvi"
+  },
+  "AZgSBq": {
+    "defaultMessage": "Add to favorites",
+    "description": "tooltip for icon button that saves a user question"
+  },
+  "BBuDqa": {
+    "defaultMessage": "Favorites",
+    "description": "Label of the favorites menu"
+  },
+  "BIB/fb": {
+    "defaultMessage": "Name prompt for easy access",
+    "description": "Placeholder for name input in create favorite modal"
+  },
+  "BmbhWk": {
+    "defaultMessage": "Spanish",
+    "description": "Label for the Spanish language option for user to select in the personalization modal"
+  },
+  "ByDvQ7": {
+    "defaultMessage": "Speed and quality set for",
+    "description": "performance strategy button prefix"
+  },
+  "CDWsco": {
+    "defaultMessage": "Use a deeper mode of reasoning",
+    "description": "Label for performance strategy switch"
+  },
+  "CLSmFi": {
+    "defaultMessage": "Content was irrelevant",
+    "description": "Negative feedback modal, precanned checkbox option 2"
+  },
+  "Cjj8dD": {
+    "defaultMessage": "Agent",
+    "description": "The label of the radio button for selecting an agent favorite"
+  },
+  "DX+s0g": {
+    "defaultMessage": "Dislike this response",
+    "description": "Tooltip for dislike button, to share that a chat message was not helpful"
+  },
+  "E58vC4": {
+    "defaultMessage": "Name",
+    "description": "The label of the input containing the name of the favorite"
+  },
+  "EHvl2f": {
+    "defaultMessage": "The limit of {maxQuestions} favorite prompts has been reached. Remove one before adding another.",
+    "description": "Error message when trying to save a new question over capacity"
+  },
+  "ELHEnq": {
+    "defaultMessage": "Maximum session size reached.",
+    "description": "Placeholder in main chat bot input, when maximum session size is reached"
+  },
+  "Ei63m2": {
+    "defaultMessage": "Prompt",
+    "description": "Header for the prompt column in the shared templates grid"
+  },
+  "ExK2zB": {
+    "defaultMessage": "You cannot have more than 50 documents.",
+    "description": "User facing warning when trying to upload documents and exceeds 50 document maximum."
+  },
+  "F5LA5I": {
+    "defaultMessage": "Please refresh and try again later",
+    "description": "Disabled chat prompt placeholder when prompt failed"
+  },
+  "FSpvGm": {
+    "defaultMessage": "Request Migration",
+    "description": "Button text to request migration to Planview Admin for scheduling agents."
+  },
+  "G+GKQm": {
+    "defaultMessage": "Report preview",
+    "description": "Label for header of the modal that displays the report preview for a scheduled agent run"
+  },
+  "G8PaHr": {
+    "defaultMessage": "Submit",
+    "description": "Label for the submit button in an elicitation message"
+  },
+  "G9FekG": {
+    "defaultMessage": "Data Scientist",
+    "description": "Label for the Manager role option for user to select in the personalization modal"
+  },
+  "GHxrNR": {
+    "defaultMessage": "Asked {agentName}:",
+    "description": "Past signposting step for asking an agent intermediary question"
+  },
+  "Gbyr78": {
+    "defaultMessage": "Adding to an existing prompt will create an agent",
+    "description": "Informational message describing the behaviour when adding to a favorite prompt"
+  },
+  "Go9IH0": {
+    "defaultMessage": "If the problem persists, please contact our Customer Care with this Session ID:",
+    "description": "Explains to user that they can provide session ID to support team"
+  },
+  "H4mM09": {
+    "defaultMessage": "Normal",
+    "description": "Menu option for Anvi font settings"
+  },
+  "H5sQRP": {
+    "defaultMessage": "Pending",
+    "description": "Message for pending file upload"
+  },
+  "HAeANO": {
+    "defaultMessage": "Email",
+    "description": "Label for the input that specifies the email address to send the report to"
+  },
+  "HDAiQF": {
+    "defaultMessage": "Something went wrong when authenticating you as a user. You might have insufficient permissions to use Anvi in this organization, please contact Planview support.",
+    "description": "Error response for authentication"
+  },
+  "HcIPX/": {
+    "defaultMessage": "Auto",
+    "description": "Label for the assistant to automatically select the language of responses"
+  },
+  "Hr5qAz": {
+    "defaultMessage": "A prompt with the same name already exists",
+    "description": "Label for name input in save prompt modal"
+  },
+  "HzEwAZ": {
+    "defaultMessage": "Favorite prompt names cannot exceed 100 characters",
+    "description": "Message to display to the user when attempting to save questions with names over the limit"
+  },
+  "I0mDBc": {
+    "defaultMessage": "Daily",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  },
+  "IZAK7W": {
+    "defaultMessage": "File exceeds the size limit",
+    "description": "Error message for file size too large during upload"
+  },
+  "Ii/sLl": {
+    "defaultMessage": "Are you sure you want to delete this document from your knowledge library?",
+    "description": "Body of the confirmation modal for deleting a document from the knowledge library"
+  },
+  "Iop8mn": {
+    "defaultMessage": "Anvi may respond with incorrect, biased, or misleading information.",
+    "description": "Third bullet point in the welcome text bubble"
+  },
+  "J/2Jrn": {
+    "defaultMessage": "Copy to favorites",
+    "description": "Button in footer of SharedTemplateGrid to copy templates"
+  },
+  "J6Isk7": {
+    "defaultMessage": "Single prompt",
+    "description": "The label of the radio button for selecting a prompt favorite"
+  },
+  "JL+N9x": {
+    "defaultMessage": "Would you like to save changes made to favorites? Unsaved changes will be lost if you choose to discard.",
+    "description": "Message displayed to user confirming if they want to save changes before moving to the Library tab in manage favorites modal"
+  },
+  "JdARsK": {
+    "defaultMessage": "Date",
+    "description": "Label for header of the column containing the run date in the agent schedule history grid "
+  },
+  "K39d43": {
+    "defaultMessage": "Prompt",
+    "description": "Label for question input in save prompt modal"
+  },
+  "KGBrmL": {
+    "defaultMessage": "Favorite prompts saved",
+    "description": "Message to display to the user when favorite prompts are saved"
+  },
+  "KNzNs1": {
+    "defaultMessage": "Waiting for user decision...",
+    "description": "Disabled chat prompt placeholder when waiting for user input on action"
+  },
+  "KWHYlf": {
+    "defaultMessage": "Chat history",
+    "description": "Label for an option for the WorkflowScheduleForm_Reporting_ReportContent_Combobox"
+  },
+  "L37cbF": {
+    "defaultMessage": "Create an agent",
+    "description": "Label of the combobox option to create a new agent in the create favorite modal"
+  },
+  "LfToqo": {
+    "defaultMessage": "Easy to read",
+    "description": "Positive feedback modal, precanned checkbox option 1"
+  },
+  "LlQnqo": {
+    "defaultMessage": "File type not supported",
+    "description": "Error message for unsupported file type during upload"
+  },
+  "M9QG67": {
+    "defaultMessage": "Oops, something went wrong, I cannot answer.",
+    "description": "Generic error response"
+  },
+  "MJHZRw": {
+    "defaultMessage": "Create multi-step prompts to execute up to 5 prompts in succession. Agents by default run automatically. If you would like to disable this feature, click the toggle located under the “Automate” column.",
+    "description": "Header description of agents shown to users when agent list is empty in the manage favorites modal"
+  },
+  "MgsE/t": {
+    "defaultMessage": "What went well?",
+    "description": "Modal title for a feedback details modal with positive options"
+  },
+  "MknY5t": {
+    "defaultMessage": "Favorite prompts must have unique names",
+    "description": "Message to display to the user when attempting to save multiple questions with the same name"
+  },
+  "N/9v0G": {
+    "defaultMessage": "Type of favorite",
+    "description": "The header of the input radio group for selecting the favorite type"
+  },
+  "NSELSH": {
+    "defaultMessage": "Save and continue",
+    "description": "Button label to save changes made to favorites before moving to the Library tab in manage favorites modal"
+  },
+  "Noa1/b": {
+    "defaultMessage": "Action requested",
+    "description": "Message displayed within an elicitation message. Such messages occur when the chat needs user confirmation, or needs the user to provide specific additional information, before continuing."
+  },
+  "OYKjf0": {
+    "defaultMessage": "Select agent to add to",
+    "description": "Placeholder for agent combobox in the create favorite modal"
+  },
+  "P8VWV8": {
+    "defaultMessage": "Manage favorites",
+    "description": "The header of the manage favorites modal"
+  },
+  "PBNyJ1": {
+    "defaultMessage": "Dark",
+    "description": "Menu option for Anvi theme settings"
+  },
+  "PCcrWS": {
+    "defaultMessage": "Automate",
+    "description": "Header for the automate column in the agent summary grid. The automate column contains a switch to toggle whether or not the agent is automated."
+  },
+  "PS56U7": {
+    "defaultMessage": "Delete document",
+    "description": "Header of the confirmation modal for deleting a document from the knowledge library"
+  },
+  "Prf9+W": {
+    "defaultMessage": "Edit",
+    "description": "The label of the edit favorite button"
+  },
+  "Q5Q1DZ": {
+    "defaultMessage": "Welcome to Anvi",
+    "description": "Title of welcome text bubble"
+  },
+  "QOeh0J": {
+    "defaultMessage": "Analyzing {agentName} Answer",
+    "description": "Signposting step when waiting for agent response"
+  },
+  "QaRdiv": {
+    "defaultMessage": "Your AI assistant for Connected Work",
+    "description": "Brief explanation of the role of Anvi"
+  },
+  "QcYyAl": {
+    "defaultMessage": "Privacy Statement",
+    "description": "Privacy statement link label"
+  },
+  "QdNLNe": {
+    "defaultMessage": "Tags",
+    "description": "Header for the tags column in the shared templates grid"
+  },
+  "Qze4O6": {
+    "defaultMessage": "Close",
+    "description": "Close button for modal windows"
+  },
+  "R76XGt": {
+    "defaultMessage": "There are no previous scheduled agent runs.",
+    "description": "Message to display when there are no previous runs for the scheduled agent"
+  },
+  "RFwNo0": {
+    "defaultMessage": "Font Size",
+    "description": "Menu title for Anvi font settings"
+  },
+  "RjAn4R": {
+    "defaultMessage": "Input email to receive report",
+    "description": "Placeholder for the input that specifies the email address to send the report to"
+  },
+  "Rn5YKy": {
+    "defaultMessage": "German",
+    "description": "Label for the German language option for user to select in the personalization modal"
+  },
+  "RoZIuv": {
+    "defaultMessage": "some type",
+    "description": "Placeholder text for the natural language communication style/type input in the personalization modal"
+  },
+  "RogX+V": {
+    "defaultMessage": "Name and create multi-step prompt that can execute up to 5 prompts in succession. Prompts are sent automatically by default. The first step triggers the start of the agent.",
+    "description": "Text describing agents, at the top of the agents form"
+  },
+  "S7tWUo": {
+    "defaultMessage": "Improves my work",
+    "description": "Positive feedback modal, precanned checkbox option 4"
+  },
+  "S9WptR": {
+    "defaultMessage": "Add step",
+    "description": "Button label for adding a new prompt to an agent"
+  },
+  "SXtUFQ": {
+    "defaultMessage": "All agents",
+    "description": "The label of the view all agents tab on the manage favorites modal"
+  },
+  "SaiQEA": {
+    "defaultMessage": "some phrase",
+    "description": "Placeholder text for the natural language definition input for acronyms/terminology in the personalization modal"
+  },
+  "SdzleD": {
+    "defaultMessage": "To see release notes, please visit our <link>Customer Success Center</link>.",
+    "description": "Directions to release notes in Anvi about modal."
+  },
+  "SrzPBA": {
+    "defaultMessage": "Compose Email",
+    "description": "Placeholder text to open the email application when the email does not have a recipient"
+  },
+  "Sx9mUG": {
+    "defaultMessage": "The data provided is not well formed. I cannot answer.",
+    "description": "Error displayed when server rejects request as malformed"
+  },
+  "SxwSMQ": {
+    "defaultMessage": "Content was vague",
+    "description": "Negative feedback modal, precanned checkbox option 1"
+  },
+  "T4vJgl": {
+    "defaultMessage": "some acronym",
+    "description": "Placeholder text for the natural language terminology/acronyms input in the personalization modal"
+  },
+  "Tv7b35": {
+    "defaultMessage": "Discard changes",
+    "description": "Button label to discard changes made to favorites before moving to the Library tab in manage favorites modal"
+  },
+  "Tvlgjc": {
+    "defaultMessage": "Respond to me in {preferredLanguage} with a communication style that is {communicationStyle}.",
+    "description": "Prompt template for user to enter their language and preferred communication style into the personalization modal"
+  },
+  "Tzl6Wl": {
+    "defaultMessage": "Favorite prompts",
+    "description": "The label of the submenu section containing the existing favorite prompts"
+  },
+  "ULcQU4": {
+    "defaultMessage": "Analyzing Question",
+    "description": "Signposting step when analyzing user question"
+  },
+  "UjDXaj": {
+    "defaultMessage": "Remove from favorites",
+    "description": "Tooltip for button to remove prompt from favorites"
+  },
+  "UqEK9/": {
+    "defaultMessage": "Give prompt a name for easy access",
+    "description": "Placeholder for name input in save prompt modal"
+  },
+  "V2PJ1O": {
+    "defaultMessage": "Name",
+    "description": "Label for name input in save prompt modal"
+  },
+  "V4Rqkp": {
+    "defaultMessage": "Cannot save a favorite with an empty prompt.",
+    "description": "Message to display to the user when attempting to save an empty question"
+  },
+  "VOgoBZ": {
+    "defaultMessage": "Report content",
+    "description": "Label for the combobox that specifies the content of the report"
+  },
+  "Vd1YwY": {
+    "defaultMessage": "Settings",
+    "description": "Label for settings menu (not actually visible except in tooltip on the three dots)"
+  },
+  "WD2YzK": {
+    "defaultMessage": "Weekly",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  },
+  "WL9yil": {
+    "defaultMessage": "About Anvi",
+    "description": "Header of release notes modal"
+  },
+  "XFYy2q": {
+    "defaultMessage": "Anvi uses these preferences to improve your experience.",
+    "description": "Header of the personalization modal explaining what we do with user personalization data"
+  },
+  "XMWtX1": {
+    "defaultMessage": "Edit",
+    "description": "Tooltip for button to edit a workflow"
+  },
+  "XcXemR": {
+    "defaultMessage": "Use the Library to streamline your interactions with Anvi. Select one or more templates to copy to your favorites and customize within “Prompts” or “Agents” tab.",
+    "description": "The description of the Library tab on the manage favorites modal"
+  },
+  "XlSiwL": {
+    "defaultMessage": "Tell us more",
+    "description": "Text on button. For user to share feedback details"
+  },
+  "YFEYaz": {
+    "defaultMessage": "Preview",
+    "description": "Label for tooltip for the button that will open the result preview in the agent schedule history grid"
+  },
+  "YX3I5q": {
+    "defaultMessage": "Step",
+    "description": "Label for the step column in the agent grid. The step column contains a number indicating the step of the agent."
+  },
+  "Z7h5Vh": {
+    "defaultMessage": "Oops, unable to save the prompt. Please try again later.",
+    "description": "Generic error message when failure while saving a prompt"
+  },
+  "Zi4m9r": {
+    "defaultMessage": "Your Knowledge Library",
+    "description": "Menu title for document knowledge library"
+  },
+  "ZlTEMm": {
+    "defaultMessage": "Last message",
+    "description": "Label for an option for the WorkflowScheduleForm_Reporting_ReportContent_Combobox"
+  },
+  "ao+u/U": {
+    "defaultMessage": "Agents must have unique names",
+    "description": "Message to display to the user when attempting to save multiple agents with the same name"
+  },
+  "arw3Dj": {
+    "defaultMessage": "Hi! I’m Anvi. I’d like to get to know more about you to help improve your experience and give insights into your current work. Just click Open “About me” below.",
+    "description": "Initial message to the user when Anvi is first opened and current user does not have personalization profile setup"
+  },
+  "bQMibq": {
+    "defaultMessage": "Upload failed",
+    "description": "Error message for failed file upload"
+  },
+  "bTDSCd": {
+    "defaultMessage": "RETRY TO BE",
+    "description": "Retry options label for retrying LLM response"
+  },
+  "bWTyvQ": {
+    "defaultMessage": "Copied to favorites",
+    "description": "Message to display to the user when templates are successfully are copied to their favorites"
+  },
+  "bnY0ly": {
+    "defaultMessage": "Refresh",
+    "description": "Label for the button for refreshing the applied context"
+  },
+  "c3WE+i": {
+    "defaultMessage": "We've detected problems when running the scheduled agent. Please refresh the applied context.",
+    "description": "Warning message shown to users indicating they need to refresh the applied context"
+  },
+  "c3Xaqp": {
+    "defaultMessage": "Your personal and company data are protected. Read our complete {link}.",
+    "description": "Second bullet point in the welcome text bubble"
+  },
+  "cZ3qix": {
+    "defaultMessage": "some number",
+    "description": "Placeholder text for the natural language \"years of experience\" input in the personalization modal"
+  },
+  "cisgcx": {
+    "defaultMessage": "Biweekly",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  },
+  "d4dcOB": {
+    "defaultMessage": "Starting Prompt",
+    "description": "Header for the starting prompt column in the agent summary grid"
+  },
+  "dCJhpf": {
+    "defaultMessage": "You cannot upload more than 50 documents.",
+    "description": "User facing warning when trying to upload documents exceeding 50 document maximum."
+  },
+  "dUeqsN": {
+    "defaultMessage": "Yes",
+    "description": "Label for the button to confirm cancelling pending uploads"
+  },
+  "dZ9nTJ": {
+    "defaultMessage": "First run",
+    "description": "Label for the date input that specifies the first run of the scheduled agent"
+  },
+  "e+6t3c": {
+    "defaultMessage": "Upload up to 50 documents to your knowledge library in the format of PDF, TXT, or DOC.",
+    "description": "Modal description for your knowledge library"
+  },
+  "eLGEGK": {
+    "defaultMessage": "What can I do for you?",
+    "description": "Placeholder for main chat bot input"
+  },
+  "eZHCk1": {
+    "defaultMessage": "Delete",
+    "description": "Tooltip for button to delete a workflow"
+  },
+  "eo31SO": {
+    "defaultMessage": "Color Mode",
+    "description": "Menu title for Anvi theme settings"
+  },
+  "euOJrO": {
+    "defaultMessage": "Favorites saved",
+    "description": "Message to display to the user when favorites are saved"
+  },
+  "evGtxg": {
+    "defaultMessage": "Decline",
+    "description": "Label for the decline button in an elicitation message"
+  },
+  "eyclG/": {
+    "defaultMessage": "some role",
+    "description": "Placeholder text for the natural language role/title input in the personalization modal"
+  },
+  "f19MVG": {
+    "defaultMessage": "More Thoughtful",
+    "description": "Retry option label for retrying LLM response more thoughtfully"
+  },
+  "f5r18L": {
+    "defaultMessage": "Create an agent",
+    "description": "The label of the create agent button on the manage favorites modal"
+  },
+  "f67FNq": {
+    "defaultMessage": "Name",
+    "description": "Header for the name column in the shared templates grid"
+  },
+  "fKippa": {
+    "defaultMessage": "Use the reaction icon to give input on specific responses.",
+    "description": "Fourth bullet point in the welcome text bubble"
+  },
+  "fXVFcb": {
+    "defaultMessage": "Save changes",
+    "description": "Header displayed to user confirming if they want to save changes before moving to the Library tab in manage favorites modal"
+  },
+  "fq64nR": {
+    "defaultMessage": "Favorite Agents",
+    "description": "Header of the favorite workflows menu"
+  },
+  "g+EUg+": {
+    "defaultMessage": "Favorites",
+    "description": "Tooltip for the favorites menu button"
+  },
+  "gQ5XzN": {
+    "defaultMessage": "language",
+    "description": "Placeholder text for the natural language language input in the personalization modal"
+  },
+  "gfpUat": {
+    "defaultMessage": "As of {date}",
+    "description": "Set up for the subtitle of each document in the customer documents modal"
+  },
+  "ggeV16": {
+    "defaultMessage": "Good afternoon",
+    "description": "Greeting when afternoon time"
+  },
+  "ghBKKf": {
+    "defaultMessage": "Repeat",
+    "description": "Label for the combobox that specifies the how often the scheduled agent will run."
+  },
+  "hBx0lq": {
+    "defaultMessage": "Planview Admin is required to schedule agents. Migrate to use scheduling feature.",
+    "description": "User-facing message when the user cannot schedule agents"
+  },
+  "hH8VrL": {
+    "defaultMessage": "Delete",
+    "description": "The label of the delete favorite button"
+  },
+  "hLiCys": {
+    "defaultMessage": "Side Panel",
+    "description": "Menu option for Anvi screen location settings"
+  },
+  "hMXo8q": {
+    "defaultMessage": "Turning this on will allow Anvi to run action-based steps in Planview without user confirmation.",
+    "description": "Tooltip for the checkbox that toggles whether or not actions performed by this agent requires user confirmation"
+  },
+  "hNw4Xc": {
+    "defaultMessage": "My name is {name} but you can call me {nickname}.",
+    "description": "Prompt template for user to enter their name and nickname into the personalization modal"
+  },
+  "hTqW6t": {
+    "defaultMessage": "Error",
+    "description": "The value indicating a errored run in the column containing the run result in the agent schedule history grid "
+  },
+  "hnmTDX": {
+    "defaultMessage": "Create acronym",
+    "description": "Label for the button to add an acronym in the personalization modal"
+  },
+  "hpQ2QD": {
+    "defaultMessage": "Action completed",
+    "description": "Message displayed within a message containing the action result"
+  },
+  "hriYgN": {
+    "defaultMessage": "What didn't go well?",
+    "description": "Modal title for a feedback details modal with negative options"
+  },
+  "hwO9o0": {
+    "defaultMessage": "Continue",
+    "description": "The label of the continue button on the create favorite modal. This button only shows up when the user has selected an agent"
+  },
+  "i1ac2/": {
+    "defaultMessage": "Finalized Response",
+    "description": "Past signposting step when creating final response"
+  },
+  "ia9gKI": {
+    "defaultMessage": "Gathering data...",
+    "description": "Disabled chat prompt placeholder when fetching data"
+  },
+  "ilBH+Z": {
+    "defaultMessage": "History",
+    "description": "Label for section displaying the history of runs for the scheduled agent"
+  },
+  "j41wUz": {
+    "defaultMessage": "Anvi",
+    "description": "Title of the Anvi chat bot"
+  },
+  "j6QxrD": {
+    "defaultMessage": "Acronyms I consistently use in my role:",
+    "description": "Header label for the start of the sentence above the list of terms/acronyms and their definitions in the personalization modal"
+  },
+  "jgsPiA": {
+    "defaultMessage": "Monthly",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  },
+  "k4xmMC": {
+    "defaultMessage": "French",
+    "description": "Label for the French language option for user to select in the personalization modal"
+  },
+  "k5sx2v": {
+    "defaultMessage": "Full Screen",
+    "description": "Menu option for Anvi screen location settings"
+  },
+  "kE8jfF": {
+    "defaultMessage": "You don't have any favorite agents yet. Select the star to the left of any prompt to create an agent and have it show up in this list.",
+    "description": "Info message for favorites drop down when the user has no favorite agents"
+  },
+  "kUysUb": {
+    "defaultMessage": "Question limit exceeded.",
+    "description": "Placeholder in main chat bot input, when question limit is reached"
+  },
+  "kkTcxW": {
+    "defaultMessage": "I'm Anvi, your AI assistant for Connected Work.",
+    "description": "Anvi introductory greeting"
+  },
+  "l5x6LJ": {
+    "defaultMessage": "Like this response",
+    "description": "Tooltip for like button, for user to share that a chat message was helpful"
+  },
+  "lJcsGV": {
+    "defaultMessage": "Anvi can help you get more done. Just ask a question.",
+    "description": "First bullet point in the welcome text bubble"
+  },
+  "lLFaDw": {
+    "defaultMessage": "Never",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  },
+  "lhJrHj": {
+    "defaultMessage": "Run agent on a schedule",
+    "description": "Label for the switch that toggles whether an agent will run on a schedule"
+  },
+  "lk7IL3": {
+    "defaultMessage": "Scrum Master",
+    "description": "Label for the Scrum Master role option for user to select in the personalization modal"
+  },
+  "mKyFw0": {
+    "defaultMessage": "Delete",
+    "description": "Tooltip for button to delete a knowledge library document"
+  },
+  "n2F5oP": {
+    "defaultMessage": "Favorite agents",
+    "description": "The label of the submenu section containing the existing favorite agents"
+  },
+  "nFFAYA": {
+    "defaultMessage": "Asking {agentName}: {question}",
+    "description": "Signposting step when asking agent intermediary question"
+  },
+  "nfWIL1": {
+    "defaultMessage": "English",
+    "description": "Label for the English language option for user to select in the personalization modal"
+  },
+  "ngjFVN": {
+    "defaultMessage": "Prompt",
+    "description": "The label of the input containing the question"
+  },
+  "nkQoZ+": {
+    "defaultMessage": "Cancel",
+    "description": "Cancel button for modal windows"
+  },
+  "nnZ62g": {
+    "defaultMessage": "Is there anything you could share about what you dislike? Or how the response might be improved?",
+    "description": "Negative feedback modal textbox placeholder"
+  },
+  "o+PFGt": {
+    "defaultMessage": "Reporting",
+    "description": "Label for section containing the email address and content inputs"
+  },
+  "oBRoDd": {
+    "defaultMessage": "technical",
+    "description": "Label for the technical communication style option in the personalization modal"
+  },
+  "oWMH1S": {
+    "defaultMessage": "Send",
+    "description": "Text for the send prompt button"
+  },
+  "ohDBNp": {
+    "defaultMessage": "Inaccurate details",
+    "description": "Negative feedback modal, precanned checkbox option 3"
+  },
+  "opcXw5": {
+    "defaultMessage": "Filter by tag",
+    "description": "The label of the filter input on the shared templates tab on the manage favorites modal"
+  },
+  "oqrj7w": {
+    "defaultMessage": "Anvi Started",
+    "description": "Divider text"
+  },
+  "p+b6O9": {
+    "defaultMessage": "Remove from favorites",
+    "description": "tooltip for icon button that removes a question from favorite questions"
+  },
+  "p3KMLu": {
+    "defaultMessage": "Cancelled",
+    "description": "Message for cancelled file upload"
+  },
+  "p3ZmuE": {
+    "defaultMessage": "Something went wrong while trying to save your preferences. Please double check your inputs and try again.",
+    "description": "Label for the save button in the personalization modal"
+  },
+  "phS1YH": {
+    "defaultMessage": "Portfolio Manager",
+    "description": "Label for the Portfolio Manager role option for user to select in the personalization modal"
+  },
+  "qPbQFv": {
+    "defaultMessage": "Step {step}",
+    "description": "Label for the agent step name in the shared templates grid"
+  },
+  "qWa4zy": {
+    "defaultMessage": "Good morning",
+    "description": "Greeting when morning time"
+  },
+  "qg9/JB": {
+    "defaultMessage": "Save as a favorite prompt",
+    "description": "Save prompt modal header"
+  },
+  "qhzj4Y": {
+    "defaultMessage": "Bug/error encountered",
+    "description": "Negative feedback modal, precanned checkbox option 4"
+  },
+  "qup5oC": {
+    "defaultMessage": "Product Manager",
+    "description": "Label for the Product Manager role option for user to select in the personalization modal"
+  },
+  "r0qD1z": {
+    "defaultMessage": "Project Manager",
+    "description": "Label for the Project Manager role option for user to select in the personalization modal"
+  },
+  "rCpC8t": {
+    "defaultMessage": "Analyzing {agentName} Answer: {answer}",
+    "description": "Signposting step when analyzing agent response"
+  },
+  "rWk/yQ": {
+    "defaultMessage": "Uploading...",
+    "description": "Message for file upload in progress"
+  },
+  "rjZAkl": {
+    "defaultMessage": "High level of accuracy",
+    "description": "Positive feedback modal, precanned checkbox option 2"
+  },
+  "s1JjHc": {
+    "defaultMessage": "Manage favorites",
+    "description": "Menu item for opening the menu to manage favorite prompts"
+  },
+  "sCNaKs": {
+    "defaultMessage": "Time",
+    "description": "Label for the input that specifies the time of day the scheduled agent will run on"
+  },
+  "sMA/kS": {
+    "defaultMessage": "Result",
+    "description": "Label for header of the column containing the run result in the agent schedule history grid "
+  },
+  "sjeZSU": {
+    "defaultMessage": "Longer",
+    "description": "Retry option label for retrying LLM response to be longer"
+  },
+  "t60fvN": {
+    "defaultMessage": "Create favorite",
+    "description": "The label of the create favorite button"
+  },
+  "tO1AXM": {
+    "defaultMessage": "Create prompt",
+    "description": "Button label for adding a new favorite question when no questions exist."
+  },
+  "tSYF9a": {
+    "defaultMessage": "The prompt name is optional. If left unspecified, the prompt will be used instead.",
+    "description": "Tooltip for name input in save prompt modal"
+  },
+  "ter2kg": {
+    "defaultMessage": "My current role is {role} and I have {yearsOfExperience} years of experience in similar roles.",
+    "description": "Prompt template for user to enter their role and years of experience into the personalization modal"
+  },
+  "tgmPH2": {
+    "defaultMessage": "Is there anything you could share about what you like? Or how the response benefited you?",
+    "description": "Positive feedback modal textbox placeholder"
+  },
+  "u+59qN": {
+    "defaultMessage": "Agents",
+    "description": "The label of the agents tab on the manage favorites modal"
+  },
+  "u3ovY2": {
+    "defaultMessage": "concise",
+    "description": "Label for the concise communication style option in the personalization modal"
+  },
+  "ujkyn9": {
+    "defaultMessage": "Done",
+    "description": "Modal cancel text when uploads are finished"
+  },
+  "v+5aXi": {
+    "defaultMessage": "Finalizing Response",
+    "description": "Signposting step when creating final response"
+  },
+  "vRMb1L": {
+    "defaultMessage": "some preferred name",
+    "description": "Placeholder text for the natural language preferred name input in the personalization modal"
+  },
+  "vRa+ow": {
+    "defaultMessage": "Large",
+    "description": "Menu option for Anvi font settings"
+  },
+  "vlZxNO": {
+    "defaultMessage": "The limit of {maxWorkflows} agents has been reached. Remove {numToRemove} before adding more.",
+    "description": "Label of the error notification when there are too many agents in favorites to copy to favorite agents"
+  },
+  "vrUdzL": {
+    "defaultMessage": "Remove step",
+    "description": "Button tooltip for removing a prompt from an agent"
+  },
+  "w3c3rK": {
+    "defaultMessage": "About Anvi",
+    "description": "Menu title for about modal"
+  },
+  "w7Y5LB": {
+    "defaultMessage": "Run",
+    "description": "Label for header of the column containing the run number in the agent schedule history grid "
+  },
+  "wCsUHj": {
+    "defaultMessage": "Open \"About me\"",
+    "description": "Action option button found in the initial personalization message that opens the personalization modal"
+  },
+  "wEbPba": {
+    "defaultMessage": "No prompts yet. Start creating a favorite prompt.",
+    "description": "Label shown to users when saved questions list is empty"
+  },
+  "wEqewC": {
+    "defaultMessage": "From Agent",
+    "description": "Message displayed below a user chat message bubble indicating it originated from an agent"
+  },
+  "wKHMre": {
+    "defaultMessage": "Other",
+    "description": "Label for the Other role option for user to select in the personalization modal"
+  },
+  "whjlss": {
+    "defaultMessage": "An agent can contain up to 5 related prompts. The first step triggers the start of an agent. When “Automate” is enabled, each step will be sent automatically, without waiting for your input.",
+    "description": "The description of the view all agents tab on the manage favorites modal"
+  },
+  "wtLIIW": {
+    "defaultMessage": "Automated",
+    "description": "Label for the chip that indicates an agent will run actions without requiring user confirmation"
+  },
+  "wxUCWh": {
+    "defaultMessage": "Thinking...",
+    "description": "Disabled chat prompt placeholder during prompt execution when broker is deciding which agent to talk to"
+  },
+  "x+ESe/": {
+    "defaultMessage": "Oops, something went wrong while uploading the data. I cannot answer.",
+    "description": "Generic error response while updating config"
+  },
+  "xzsQ+E": {
+    "defaultMessage": "Applied Context",
+    "description": "Label for section displaying the context for the scheduled agent"
+  },
+  "y3fEOB": {
+    "defaultMessage": "Manage favorites",
+    "description": "Manage favorite prompts modal header"
+  },
+  "y4aSSs": {
+    "defaultMessage": "Name",
+    "description": "Header for the name column in the agent summary grid"
+  },
+  "yC3IPU": {
+    "defaultMessage": "Delete",
+    "description": "Label for the button to confirm deletion of a document from the knowledge library"
+  },
+  "yP9LOW": {
+    "defaultMessage": "Type to search for tags to filter by",
+    "description": "The placeholder of the filter input on the shared templates tab on the manage favorites modal"
+  },
+  "ypLPzZ": {
+    "defaultMessage": "Copyright &copy; 2024 by Planview, Inc. All rights reserved.",
+    "description": "Copyright footer"
+  },
+  "z8GZi2": {
+    "defaultMessage": "Light",
+    "description": "Menu option for Anvi theme settings"
+  },
+  "zWuuiT": {
+    "defaultMessage": "Yearly",
+    "description": "Label for an option in the WorkflowScheduleForm_Repeat_Input combobox"
+  }
+}
