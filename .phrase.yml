@@ -11,6 +11,17 @@ phrase:
         update_translations: true
         tags: Copilot
 
+  push:
+    sources:
+    # OKR
+    - file: ./OKR/translations/<locale_name>.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: simple_json
+        update_translations: true
+        tags: OKR
+
+
   pull:
     targets:
      # Copilot
@@ -19,3 +30,10 @@ phrase:
       params:
         file_format: react_simple_json
         tags: Copilot
+
+    # OKR
+    - file: ./projects/OKR/translations/<locale_name>.json
+      project_id: 1f7127b871a3e4f5872c37836ca06116
+      params:
+        file_format: simple_json
+        tags: OKR
