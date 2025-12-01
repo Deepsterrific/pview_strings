@@ -11,8 +11,6 @@ phrase:
         update_translations: true
         tags: Copilot
 
-  push:
-    sources:
     # OKR
     - file: ./OKR/translations/<locale_name>.json
       project_id: 1f7127b871a3e4f5872c37836ca06116
