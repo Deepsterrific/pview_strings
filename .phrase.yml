@@ -17,7 +17,7 @@ phrase:
     - file: ./OKR/translations/<locale_name>.json
       project_id: 1f7127b871a3e4f5872c37836ca06116
       params:
-        file_format: simple_json
+        file_format: react_simple_json
         update_descriptions: true
         update_translations: true
         autotranslate: true
@@ -37,5 +37,5 @@ phrase:
     - file: ./OKR/translations/<locale_name>.json
       project_id: 1f7127b871a3e4f5872c37836ca06116
       params:
-        file_format: simple_json
+        file_format: react_simple_json
         tags: OKR
