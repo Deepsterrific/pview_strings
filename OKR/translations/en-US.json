@@ -15,7 +15,7 @@
   "app.services.description": "Check out these services",
   "app.services.title": "Services here",
   "app.subtitle": "i18n Demo App",
+  "app.title": "Demo App",
   "app.support": "Please contact our support team for any technical issues",
-  "app.supporthours": "We are available 24 hours a day, 7 days a week.",
-  "app.title": "Demo App"
+  "app.supporthours": "We are available 24 hours a day, 7 days a week."
 }
